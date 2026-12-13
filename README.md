@@ -2,6 +2,8 @@
 
 ### Asteroid Classification and Diameter Prediction Using Machine Learning
 
+🚀 **Live Demo:** [Launch Planetary Defense Analytics App](https://planetary-defense-analytics-pxzownps6qdwy68imfc4yy.streamlit.app/)
+
 ## Project Overview
 
 Planetary Defense Analytics is a machine learning project that uses NASA asteroid data to identify Potentially Hazardous Asteroids (PHAs) and predict asteroid diameters.
